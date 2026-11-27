@@ -23,7 +23,14 @@
 - [x] Uji skenario rusak S2 dan S6 lewat DevTools (aplikasi tetap hidup)
 - [x] README lengkap, CHANGELOG, tag `v0.4.0`
 
-## Sprint 5 (rencana)
+## Sprint 5 (SELESAI, v1.0.0) — Demo akhir: kit demo dan bukti
+- [x] `demo-kit.js` dari LAMPIRAN dipasang sebelum script utama, aktif hanya dengan `?demo=1`
+- [x] `window.DEMO_KIT.isiContoh` mengisi 5 tugas + 2 catatan contoh dengan tanggal relatif ke hari demo
+- [x] Isi contoh, Reset, penghitung waktu 5/7 menit, dan spanduk error teruji di Chrome (P14)
+- [x] Uji kit demo Level 2: kesalahan sengaja memunculkan spanduk + tombol Muat ulang
+- [x] Tag `v1.0.0` dan slide demo ≤10 halaman
+
+## Setelah P14 (belum dikerjakan)
 - [ ] Ekspor/impor data (JSON)
 - [ ] Penyimpanan coretan Board
 - [ ] Tes otomatis untuk `state.js` (urutkan, validasi) dan `simpanan.js` (data rusak)

@@ -2,6 +2,12 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/); versi mengikuti [SemVer](https://semver.org/).
 
+## [1.0.0] - 2026-11-27
+### Added
+- `demo-kit.js` dari LAMPIRAN Demo Akhir, dimuat sebelum `src/main.js` dan hanya aktif bila alamat diakhiri `?demo=1`.
+- `window.DEMO_KIT` di `index.html`: `kunciStorage: ['tugaside:v1']` dan `isiContoh()` yang menulis 5 tugas + 2 catatan contoh bertanggal relatif terhadap hari demo.
+- README bagian mode demo, sumber templat `demo-kit.js`, dan ROADMAP Sprint 5.
+
 ## [0.4.0] - 2026-11-13
 ### Added
 - Komponen reusable `KartuTugas` dan `BuatBadge` di `src/komponen.js`; markup kartu tugas ditulis sekali dan dipakai untuk semua item daftar, teks pengguna lewat `textContent`.

@@ -14,6 +14,22 @@ python -m http.server 5500
 
 Alternatif: Live Server (VS Code) atau `npx vite`. Tanpa build step, tanpa dependensi eksternal.
 
+### Mode demo (`?demo=1`)
+
+Untuk demo di kelas, buka alamat dengan akhiran `?demo=1`:
+
+```text
+http://127.0.0.1:5500/?demo=1
+```
+
+Panel kecil di kanan atas berisi **Isi contoh**, **Reset**, dan penghitung waktu (berubah kuning di menit ke-5, merah di menit ke-7). Tanpa `?demo=1`, aplikasi berjalan normal dan panel tidak muncul.
+
+- **Isi contoh** menulis 5 tugas dan 2 catatan contoh ke kunci `tugaside:v1`, lalu memuat ulang halaman.
+- **Reset** menghapus kunci `tugaside:v1`, lalu memuat ulang halaman.
+- Kesalahan JavaScript saat demo muncul sebagai spanduk merah di bawah dengan tombol **Muat ulang**, sementara jejak aslinya tetap tercatat di Console.
+
+Data contoh ditulis ke kunci yang sama dengan penyimpanan aplikasi (`tugaside:v1`), jadi tanggalnya relatif terhadap hari demo (besok, +2, +4, +6, kemarin).
+
 ## 2. Fitur MVP dan Statusnya
 
 | Fitur | Status |
@@ -31,7 +47,8 @@ Alternatif: Live Server (VS Code) atau `npx vite`. Tanpa build step, tanpa depen
 ## 3. Struktur Modul
 
 ```
-index.html      markup halaman
+index.html      markup halaman + pengaturan window.DEMO_KIT
+demo-kit.js     kit demo dari LAMPIRAN P14 (tidak diubah)
 style.css       tema dashboard (dipakai juga timer.html)
 timer.html      timer Pomodoro mandiri (dimuat lewat iframe)
 src/
@@ -96,3 +113,5 @@ Bila data rusak atau penyimpanan gagal, aplikasi tetap hidup dan pengguna diberi
 ## 10. Sumber Templat
 
 `docs/konsep/index.html` dan `docs/konsep/tampil.js` disalin persis dari LAMPIRAN Tugas 7 — Konsep Produk (berkas soal dari ETHOL) dan tidak diubah; hanya `docs/konsep/konsep.js` yang diisi dengan konsep TugasIde.
+
+`demo-kit.js` disalin persis dari LAMPIRAN Demo Akhir — Kit Demo (`demo-kit.js`, berkas soal dari ETHOL) dan tidak diubah. Yang ditulis sendiri hanya pengaturan `window.DEMO_KIT` di `index.html` (kunci `tugaside:v1` dan fungsi `isiContoh`).
