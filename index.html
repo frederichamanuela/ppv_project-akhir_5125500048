@@ -246,6 +246,34 @@
   </div>
 
   <div id="toast" class="toast" role="status"></div>
+  <script>
+    // Kit demo (P14): aktif hanya dengan ?demo=1. Data contoh ditulis ke kunci penyimpanan aplikasi,
+    // lalu halaman dimuat ulang supaya terbaca oleh state.js.
+    window.DEMO_KIT = {
+      kunciStorage: ['tugaside:v1'],
+      isiContoh() {
+        const tanggal = (n) => {
+          const d = new Date();
+          d.setHours(12, 0, 0, 0);
+          d.setDate(d.getDate() + n);
+          return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+        };
+        const tugas = [
+          { id: 900005, nama: 'LAPORAN P12 — EVALUASI UI', matkul: 'PRAKTIKUM PEMROGRAMAN VISUAL', deadline: tanggal(1), prioritas: 'URGENT', ket: 'KUMPUL PDF + LINK FIGMA', done: false },
+          { id: 900004, nama: 'REVISI STORYBOARD IKLAN', matkul: 'PRODUKSI KONTEN DIGITAL', deadline: tanggal(2), prioritas: 'SEMI URGENT', ket: 'REVISI SCENE 3-5', done: false },
+          { id: 900003, nama: 'KUIS JARINGAN KOMPUTER', matkul: 'JARINGAN KOMPUTER', deadline: tanggal(4), prioritas: 'SEMI URGENT', ket: 'MATERI OSI + TCP/IP', done: false },
+          { id: 900002, nama: 'ANIMASI LOGO E-BIO', matkul: 'PRAKTIKUM ANIMASI 2D', deadline: tanggal(6), prioritas: 'NORMAL', ket: 'DURASI 5 DETIK, 24 FPS', done: false },
+          { id: 900001, nama: 'LAPORAN P11 — MODULARISASI', matkul: 'PRAKTIKUM PEMROGRAMAN VISUAL', deadline: tanggal(-1), prioritas: 'NORMAL', ket: 'SUDAH DIKUMPUL', done: true }
+        ];
+        const catatan = [
+          { id: 910002, title: 'CHECKLIST DEMO', body: 'Isi contoh -> tambah tugas -> selesai + refresh -> notes -> whiteboard -> timer -> reset.', ts: '27 NOV' },
+          { id: 910001, title: 'IDE PROYEK AKHIR', body: 'Tracker tugas + whiteboard + timer. Fokus: satu daftar yang tidak hilang saat refresh.', ts: '20 NOV' }
+        ];
+        localStorage.setItem('tugaside:v1', JSON.stringify({ tugas, catatan }));
+      }
+    };
+  </script>
+  <script src="./demo-kit.js"></script>
   <script type="module" src="./src/main.js"></script>
 </body>
 </html>
