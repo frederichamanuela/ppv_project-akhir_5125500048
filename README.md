@@ -107,7 +107,7 @@ Bila data rusak atau penyimpanan gagal, aplikasi tetap hidup dan pengguna diberi
 ## 9. Kredit Aset dan Pustaka
 
 - Tanpa pustaka/framework eksternal: HTML, CSS, dan JavaScript murni (ES Modules).
-- `assets/logo.svg`, `assets/kosong.svg`, `assets/selesai.wav`: aset buatan sendiri untuk aplikasi ini.
+- `assets/logo.svg` dan `assets/selesai.wav`: aset buatan sendiri untuk aplikasi ini.
 - Referensi desain: <https://id.pinterest.com/pin/707276316520163390/> (tampilan UI) dan <https://oatside.com/> (animasi interaktif).
 
 ## 10. Sumber Templat

@@ -186,7 +186,6 @@ input[type="color"]{width:56px;min-width:56px;height:44px;padding:4px;margin-top
 
 .empty{text-align:center;padding:32px 12px;border:1px dashed rgba(45,38,84,.3);border-radius:12px;margin-top:14px;background:var(--bg)}
 .empty p{text-align:center;color:var(--muted)}
-.empty-img{width:96px;height:auto;margin:0 auto 4px;display:block}
 .empty-box{width:90px;height:70px;border:1px solid var(--line);border-radius:10px;margin:0 auto 12px;background:var(--paper);padding:12px}
 .empty-line{height:10px;background:rgba(45,38,84,.1);border-radius:99px;margin-top:10px}
 .empty-line.short{width:60%}

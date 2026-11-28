@@ -7,6 +7,9 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/); versi mengikut
 - `demo-kit.js` dari LAMPIRAN Demo Akhir, dimuat sebelum `src/main.js` dan hanya aktif bila alamat diakhiri `?demo=1`.
 - `window.DEMO_KIT` di `index.html`: `kunciStorage: ['tugaside:v1']` dan `isiContoh()` yang menulis 5 tugas + 2 catatan contoh bertanggal relatif terhadap hari demo.
 - README bagian mode demo, sumber templat `demo-kit.js`, dan ROADMAP Sprint 5.
+### Fixed
+- Nama berkas audio penyelesaian timer disamakan dengan yang dipanggil kode (`assets/selesai.wav`), sehingga bunyi timer berbunyi lagi.
+- Rujukan gambar `assets/kosong.svg` yang tidak pernah ada dihapus; keadaan kosong memakai kotak garis yang sudah ada, dan Console bersih dari 404.
 
 ## [0.4.0] - 2026-11-13
 ### Added
