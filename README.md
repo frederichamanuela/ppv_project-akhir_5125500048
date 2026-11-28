@@ -115,3 +115,5 @@ Bila data rusak atau penyimpanan gagal, aplikasi tetap hidup dan pengguna diberi
 `docs/konsep/index.html` dan `docs/konsep/tampil.js` disalin persis dari LAMPIRAN Tugas 7 — Konsep Produk (berkas soal dari ETHOL) dan tidak diubah; hanya `docs/konsep/konsep.js` yang diisi dengan konsep TugasIde.
 
 `demo-kit.js` disalin persis dari LAMPIRAN Demo Akhir — Kit Demo (`demo-kit.js`, berkas soal dari ETHOL) dan tidak diubah. Yang ditulis sendiri hanya pengaturan `window.DEMO_KIT` di `index.html` (kunci `tugaside:v1` dan fungsi `isiContoh`).
+
+Tautan publik untuk kedua berkas soal tidak tersedia karena hanya dibagikan lewat ETHOL; berkas aslinya ada di lampiran tugas masing-masing.
